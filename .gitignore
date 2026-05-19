@@ -1,0 +1,22 @@
+# IDE
+.idea/
+*.iml
+*.iws
+
+# Maven
+target/
+
+# OS
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Eclipse/IntelliJ
+*.classpath
+*.project
+*.settings
+
+# Test samples (PDFs — not tracked in VCS)
+test-samples/*.pdf
+test-samples/out/
